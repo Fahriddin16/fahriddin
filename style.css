@@ -1,0 +1,86 @@
+.ota1{
+    width: 200px;
+    height: 200px;
+    
+}
+.ota2{
+    width: 400px;
+    height: 200px;
+    
+    display: flex;
+    justify-content: space-between;
+}
+.ota3{
+    width: 300px;
+    height: 200px;
+   
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: start;
+   
+}
+.bobo{
+    display: flex;
+    justify-content: space-between;
+}
+
+button{
+    margin-top: 15px;
+    border: 3px solid rgb(9, 12, 9);
+    border-radius: 10px;
+}
+button:hover{
+    box-shadow: 3px 3px 3px red;
+}
+button:active{
+    background-color: red;
+}
+.ona1{
+    width: 400px;
+    height: 400px;
+}
+.ona2{
+    width: 400px;
+    height: 400px;
+    
+}
+.buvi{
+    display: flex;
+    justify-content: space-around;
+}
+
+.kenja1{
+    width: 200px;
+    height: 200px;
+  
+}
+.kenja2{
+    width: 200px;
+    height: 200px;
+   
+}
+.kenja3{
+    width: 200px;
+    height: 200px;
+  
+}
+.kenja4{
+    width: 200px;
+    height: 200px;
+
+}
+.kenja5{
+    width: 200px;
+    height: 200px;
+ 
+}
+.kenja6{
+    width: 200px;
+    height: 200px;
+   
+}
+.ena{
+    display: flex;
+    justify-content: space-evenly;
+}
